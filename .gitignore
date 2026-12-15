@@ -1,0 +1,14 @@
+/.next/
+/out/
+/node_modules/
+/.local-data/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+*.log
+/.impeccable/
+/qa-output/
+/tmp/
+.DS_Store
+.vercel/
