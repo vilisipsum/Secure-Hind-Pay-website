@@ -1,0 +1,7 @@
+.env*
+.local-data/
+.impeccable/
+qa-output/
+tmp/
+*.tsbuildinfo
+*.log

@@ -1,0 +1,61 @@
+{
+  "name": "secure-hind-pay",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "qa": "node scripts/check.mjs",
+    "qa:lead": "node tests/calculator-flow.mjs",
+    "qa:mobile": "node scripts/lighthouse.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5",
+    "@fontsource-variable/sora": "^5",
+    "@react-three/drei": "^10",
+    "@react-three/fiber": "^9",
+    "@supabase/ssr": "latest",
+    "@supabase/supabase-js": "^2",
+    "@tiptap/pm": "^3",
+    "@tiptap/react": "^3",
+    "@tiptap/starter-kit": "^3",
+    "framer-motion": "^12",
+    "gsap": "^3.14",
+    "lucide-react": "^0.577",
+    "next": "^16.4.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "resend": "^6",
+    "sanitize-html": "^2.17",
+    "server-only": "^0.0.1",
+    "sharp": "^0.35.6",
+    "three": "^0.183.0",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4",
+    "@electric-sql/pglite": "latest",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/sanitize-html": "^2",
+    "@types/three": "^0.183",
+    "chrome-launcher": "^1.2.3",
+    "eslint": "^9",
+    "eslint-config-next": "^16.4",
+    "lighthouse": "^13",
+    "playwright": "^1.58",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4",
+    "tsx": "^4",
+    "typescript": "~5.9.3"
+  }
+}

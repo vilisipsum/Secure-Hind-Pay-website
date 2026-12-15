@@ -1,0 +1,465 @@
+.shp-admin {
+  --ad-muted: #52627b;
+  --ad-line: #d9e2ee;
+  --ad-radius: 15px;
+  background: var(--mist);
+  color: var(--navy);
+  min-height: 100svh;
+  font-size: 0.94rem;
+  overflow-wrap: anywhere;
+}
+.shp-admin :is(main, section, div, label, fieldset) {
+  min-width: 0;
+}
+.shp-admin h1 {
+  font-size: clamp(1.65rem, 3vw, 2.2rem);
+}
+.shp-admin h2 {
+  font-size: 1.27rem;
+}
+.shp-admin h3 {
+  font-size: 1.05rem;
+}
+.shp-admin a,
+.shp-admin summary {
+  color: var(--action);
+  font-weight: 750;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.shp-admin summary {
+  padding-block: 0.5rem;
+}
+.shp-admin details[open] summary {
+  margin-bottom: 0.75rem;
+}
+.shp-admin :is(.ad-hint, small) {
+  color: var(--ad-muted);
+  font-size: 0.85rem;
+}
+.shp-admin small {
+  display: block;
+  margin-top: 0.3rem;
+}
+.shp-admin .ad-login {
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+  padding: 1rem;
+  background: linear-gradient(135deg, #edf5ff, #f9fbff 60%, #fff6df);
+}
+.shp-admin .ad-login .ad-box {
+  width: min(100%, 27rem);
+  padding: clamp(1.25rem, 5vw, 2.25rem);
+  gap: 1.5rem;
+  box-shadow: 0 20px 60px #07152d0d;
+}
+.shp-admin .ad-login .ad-button {
+  width: 100%;
+}
+.shp-admin .ad-login .ad-actions {
+  justify-content: space-between;
+  align-items: center;
+}
+.shp-admin .ad-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font:
+    700 1rem var(--font-display),
+    sans-serif;
+  letter-spacing: -0.03em;
+}
+.shp-admin .ad-shell {
+  display: grid;
+  grid-template-columns: 16rem minmax(0, 1fr);
+  min-height: 100svh;
+}
+.shp-admin .ad-skip {
+  position: fixed;
+  z-index: 10;
+  left: 1rem;
+  top: -200%;
+  padding: 0.65rem 1rem;
+  background: white;
+}
+.shp-admin .ad-skip:focus {
+  top: 1rem;
+}
+.shp-admin aside {
+  background: var(--navy);
+  color: white;
+  padding: 1.75rem 1.2rem;
+}
+.shp-admin aside nav {
+  display: grid;
+  gap: 0.18rem;
+  margin-block: 1.6rem;
+}
+.shp-admin aside a {
+  color: #d3dff4;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.68rem 0.9rem;
+  border-radius: 0.55rem;
+  font-size: 0.895rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+.shp-admin aside svg {
+  flex: none;
+}
+.shp-admin aside a:hover {
+  background: #213a62;
+}
+.shp-admin aside a[aria-current] {
+  color: #fff;
+  background: var(--action);
+}
+.shp-admin aside .ad-visit {
+  color: var(--gold);
+}
+.shp-admin .ad-shell main {
+  display: grid;
+  align-content: start;
+  justify-items: stretch;
+  gap: 1.2rem;
+  width: 100%;
+  max-width: 78rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 4vw, 3.5rem);
+}
+.shp-admin header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8rem;
+}
+.shp-admin header h1 {
+  margin-top: 0.35rem;
+}
+.shp-admin .ad-box,
+.shp-admin .ad-stats > div {
+  display: grid;
+  align-content: start;
+  gap: 1.2rem;
+  border-radius: var(--ad-radius);
+  border: 1px solid var(--ad-line);
+  padding: clamp(1rem, 2.4vw, 1.8rem);
+  background: white;
+}
+.shp-admin details.ad-box {
+  display: block;
+}
+.shp-admin .ad-box > p:not([class]) {
+  color: var(--ad-muted);
+}
+.shp-admin .ad-pair,
+.shp-admin .ad-stats,
+.shp-admin .ad-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.shp-admin .ad-columns {
+  align-items: start;
+}
+.shp-admin .ad-stats {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.shp-admin .ad-stats > div {
+  gap: 0.55rem;
+}
+.shp-admin .ad-stats dt {
+  color: var(--ad-muted);
+  font-weight: 650;
+}
+.shp-admin .ad-stats dd {
+  font:
+    680 clamp(1.5rem, 2.6vw, 2.5rem) var(--font-display),
+    sans-serif;
+  letter-spacing: -0.04em;
+}
+.shp-admin .ad-stats > div:first-child {
+  color: white;
+  background: var(--navy);
+}
+.shp-admin .ad-stats > div:first-child dt {
+  color: #d6e5ff;
+}
+.shp-admin .ad-fields {
+  display: grid;
+  gap: 1.2rem;
+}
+.shp-admin .ad-actions {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+.shp-admin .ad-grow {
+  flex: 1 1 15rem;
+}
+.shp-admin label {
+  display: grid;
+  align-content: start;
+  gap: 0.4rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+.shp-admin :is(input:not([type="hidden"], [type="checkbox"]), textarea, select) {
+  min-width: 0;
+  width: 100%;
+  border: 1px solid #8394af;
+  padding: 0.58rem 0.68rem;
+  border-radius: 8px;
+  background: white;
+  font:
+    500 1rem/1.45 var(--font-body),
+    sans-serif;
+  min-height: 45px;
+  color: var(--navy);
+}
+.shp-admin input::file-selector-button {
+  font-weight: 700;
+  color: var(--action);
+  margin-right: 0.8rem;
+  cursor: pointer;
+}
+.shp-admin textarea {
+  resize: vertical;
+}
+.shp-admin .ad-check {
+  display: flex;
+  align-items: start;
+  gap: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.shp-admin input[type="checkbox"] {
+  flex: none;
+  margin-top: 0.1rem;
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: var(--action);
+}
+.shp-admin .ad-button,
+.shp-admin .ad-logout {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 740;
+  min-height: 45px;
+  padding: 0.6rem 1.1rem;
+  background: var(--action);
+  color: white;
+  text-decoration: none;
+}
+.shp-admin .ad-button:hover {
+  background: #0c4198;
+}
+.shp-admin .ad-button:disabled {
+  opacity: 0.58;
+}
+.shp-admin .ad-outline,
+.shp-admin .ad-logout {
+  background: white;
+  color: var(--navy);
+  border: 1px solid #aab9cf;
+}
+.shp-admin .ad-outline:hover,
+.shp-admin .ad-logout:hover {
+  background: #e3efff;
+}
+.shp-admin .ad-danger {
+  background: #a5232e;
+}
+.shp-admin .ad-danger:hover {
+  background: #821928;
+}
+.shp-admin .ad-error,
+.shp-admin .ad-success {
+  color: #a5232e;
+  font-weight: 680;
+  align-self: center;
+}
+.shp-admin .ad-success {
+  color: #086348;
+}
+.shp-admin .ad-shortcut,
+.shp-admin .ad-list-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--ad-line);
+}
+.shp-admin .ad-shortcut {
+  text-decoration: none;
+  padding-block: 1rem;
+  color: var(--navy);
+}
+.shp-admin .ad-shortcut:hover {
+  color: var(--action);
+}
+.shp-admin .ad-shortcut span {
+  flex: 1;
+}
+.shp-admin .ad-tag {
+  display: inline-block;
+  white-space: nowrap;
+  font-size: 0.8rem;
+  font-weight: 750;
+  border-radius: 6px;
+  background: #eff2f7;
+  color: #354662;
+  padding: 0.15rem 0.52rem;
+}
+.shp-admin .ad-tag[data-status="New"] {
+  background: #e2efff;
+  color: #07469a;
+}
+.shp-admin .ad-tag[data-status="Converted"] {
+  background: #daf6eb;
+  color: #075e47;
+}
+.shp-admin .ad-table {
+  overflow-x: auto;
+}
+.shp-admin table {
+  width: 100%;
+  white-space: nowrap;
+  text-align: left;
+  font-size: 0.9rem;
+}
+.shp-admin :is(th, td) {
+  padding: 0.85rem 0.6rem;
+  border-bottom: 1px solid var(--ad-line);
+}
+.shp-admin th {
+  background: var(--mist);
+  color: var(--ad-muted);
+}
+.shp-admin :is(.ad-history li, .ad-log) {
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--ad-line);
+  white-space: pre-wrap;
+}
+.shp-admin .ad-info {
+  display: grid;
+  gap: 0.8rem;
+}
+.shp-admin .ad-info dt {
+  font-size: 0.8rem;
+  color: var(--ad-muted);
+  text-transform: capitalize;
+}
+.shp-admin .ad-info dd {
+  white-space: pre-wrap;
+}
+.shp-admin .ad-preview {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.shp-admin .ad-editor {
+  display: grid;
+  gap: 0.7rem;
+}
+.shp-admin .ad-editor [role="group"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.shp-admin .ad-editor [role="group"] button {
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.4rem 0.65rem;
+  border-radius: 0.4rem;
+  background: #edf3fa;
+  min-height: 36px;
+}
+.shp-admin .ad-editor [role="group"] button[aria-pressed="true"] {
+  background: var(--action);
+  color: white;
+}
+.shp-admin .tiptap {
+  border: 1px solid #8394af;
+  border-radius: 8px;
+  padding: 1rem;
+  font-size: 1rem;
+  min-height: 16rem;
+}
+.shp-admin .tiptap > * + * {
+  margin-top: 0.85em;
+}
+.shp-admin .tiptap ul {
+  list-style: disc;
+  margin-left: 1.4em;
+}
+.shp-admin .tiptap ol {
+  list-style: decimal;
+  margin-left: 1.4em;
+}
+.shp-admin .tiptap blockquote {
+  border-left: 3px solid var(--blue);
+  padding-left: 1rem;
+}
+@media (max-width: 1050px) {
+  .shp-admin .ad-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .shp-admin .ad-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 850px) {
+  .shp-admin .ad-shell {
+    display: block;
+  }
+  .shp-admin aside {
+    padding: 0.9rem 0.8rem;
+    position: relative;
+  }
+  .shp-admin aside nav {
+    margin: 0.8rem 0 0;
+    display: flex;
+    overflow-x: auto;
+    padding: 0.4rem;
+    white-space: nowrap;
+  }
+  .shp-admin aside .ad-visit {
+    position: absolute;
+    top: 1rem;
+    right: 0.4rem;
+    font-size: 0.8rem;
+    gap: 0.35rem;
+  }
+}
+@media (max-width: 600px) {
+  .shp-admin .ad-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .shp-admin .ad-brand {
+    font-size: 0.9rem;
+    gap: 0.3rem;
+  }
+  .shp-admin .ad-stats {
+    gap: 0.7rem;
+  }
+  .shp-admin .ad-stats dt {
+    font-size: 0.82rem;
+  }
+  .shp-admin .ad-list-item {
+    align-items: start;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+}

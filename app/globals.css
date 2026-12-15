@@ -1,0 +1,96 @@
+@import "tailwindcss";
+:root {
+  --navy: #07152d;
+  --blue: #2f7bff;
+  --gold: #f5b82e;
+  --white: #fff;
+  --mist: #f3f7fc;
+  --ink: #41516b;
+  --line: #d8e1ef;
+  --action: #1555be;
+  --control: 10px;
+  --radius: 16px;
+  --size-1: clamp(2.35rem, 4.5vw, 4.7rem);
+  --size-2: clamp(1.85rem, 3.15vw, 3.45rem);
+  --size-3: clamp(1.12rem, 1.45vw, 1.45rem);
+  --reading: clamp(1rem, 1.2vw, 1.18rem);
+  --gutter: 6vw;
+}
+@theme inline {
+  --color-navy: var(--navy);
+  --color-electric: var(--blue);
+  --color-solar: var(--gold);
+  --color-mist: var(--mist);
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-display);
+}
+html {
+  scroll-padding-top: 1.5rem;
+  scrollbar-color: #657ca1 #edf2f9;
+}
+body {
+  font-family: var(--font-body), sans-serif;
+  font-weight: 500;
+  color: var(--navy);
+  line-height: 1.6;
+  background: white;
+  overflow-wrap: break-word;
+  font-variant-numeric: tabular-nums;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display), sans-serif;
+  text-wrap: balance;
+  font-weight: 650;
+  line-height: 1.18;
+  letter-spacing: -0.035em;
+}
+h1 {
+  font-size: var(--size-1);
+}
+h2 {
+  font-size: var(--size-2);
+}
+h3 {
+  font-size: var(--size-3);
+  letter-spacing: -0.02em;
+}
+button,
+a,
+summary {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+button:not(:disabled),
+summary,
+select {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: not-allowed;
+}
+input,
+textarea {
+  caret-color: var(--action);
+}
+::selection {
+  color: var(--navy);
+  background: #ffdc86;
+}
+:focus-visible {
+  outline: 3px solid #2271ee;
+  outline-offset: 4px;
+  box-shadow: 0 0 0 4px white;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
